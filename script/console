@@ -1,27 +1,31 @@
 #!/usr/bin/env sh
 
-# ────────────────────────────────────────────────────────────────────────
-# SPDX-FileCopyrightText: Copyright © 2026 Yehor Marichev <legal@rsqb.dev>
+#
+# SPDX-FileCopyrightText: Copyright (c) 2026 Yehor Marichev <legal@rsqb.dev>
 # SPDX-License-Identifier: MPL-2.0
 #
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at https://mozilla.org/MPL/2.0/.
-# ────────────────────────────────────────────────────────────────────────
+#
 
 # TODO @rsqb: preconditions incomplete
 # TODO @rsqb: no environment legend
 # TODO @rsqb: no postconditions
 # TODO @rsqb: no usage example
-# ┌────────────────────────────────────────────────────────────────────────────┐
-# │  Preconditions:                                                            │
-# │    - realpath($0) == <project-root>/script/*                               │
-# │    - is_executable(<project-root>/script/bootstrap)                        │
-# └────────────────────────────────────────────────────────────────────────────┘
+# +----------------------------------------------------------------------------+
+# |  Preconditions:                                                            |
+# |    - realpath($0) == <project-root>/script/*                               |
+# |    - is_executable(<project-root>/script/bootstrap)                        |
+# +----------------------------------------------------------------------------+
 
-# ═════ Initialization ═════════════════════════════════════════════════════════
+# ==============================================================================
+# Initialization
+# ==============================================================================
 
-# ───── Prologue ───────────────────────────────────────────────────────────────
+# ------------------------------------------------------------------------------
+# Prologue
+# ------------------------------------------------------------------------------
 set -euf
 
 # Resolve script directory and <project-root>; cd to root
@@ -30,7 +34,9 @@ readonly SCRIPT_DIR="$PWD"
 cd ..
 readonly PROJECT_ROOT="$PWD"
 
-# ───── Constants ──────────────────────────────────────────────────────────────
+# ------------------------------------------------------------------------------
+# Constants
+# ------------------------------------------------------------------------------
 # NOTE: keep in sync with script/bootstrap and script/clean
 readonly TOOLS_DIR="$PROJECT_ROOT/tools"
 readonly NIX_INSTALL_DIR="$TOOLS_DIR/nix"
@@ -38,17 +44,23 @@ readonly NP_BIN="$NIX_INSTALL_DIR/nix-portable"
 readonly NP_LOCATION="$NIX_INSTALL_DIR"  # in project tree so clean purges all
 readonly NP_HOME="$NP_LOCATION/.nix-portable"
 
-# ───── Environment ────────────────────────────────────────────────────────────
+# ------------------------------------------------------------------------------
+# Environment
+# ------------------------------------------------------------------------------
 readonly NP_DEBUG="${NP_DEBUG:-0}"
 readonly NP_RUNTIME="${NP_RUNTIME:-bwrap}"
 readonly NP_GIT="${NP_GIT-$(command -v git || true)}"
 NIX_PRINT_BUILD_LOGS="${NIX_PRINT_BUILD_LOGS:-false}"
 NIX_VERBOSITY="${NIX_VERBOSITY:-2}"  # 0 = error, 2 = notice, 7 = vomit
 
-# ───── Passthrough ────────────────────────────────────────────────────────────
+# ------------------------------------------------------------------------------
+# Passthrough
+# ------------------------------------------------------------------------------
 readonly XDG_CACHE_HOME="$NP_HOME/cache"
 
-# ═════ Functions ══════════════════════════════════════════════════════════════
+# ==============================================================================
+# Functions
+# ==============================================================================
 
 # XXX @rsqb: functions duplicated across scripts; worth a shared file?
 
@@ -106,7 +118,9 @@ is_true() {
 	esac
 }
 
-# ═════ Main ═══════════════════════════════════════════════════════════════════
+# ==============================================================================
+# Main
+# ==============================================================================
 
 # Ensure tools are installed
 "$SCRIPT_DIR/bootstrap"

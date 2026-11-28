@@ -1,26 +1,30 @@
 #!/usr/bin/env sh
 
-# ────────────────────────────────────────────────────────────────────────
-# SPDX-FileCopyrightText: Copyright © 2026 Yehor Marichev <legal@rsqb.dev>
+#
+# SPDX-FileCopyrightText: Copyright (c) 2026 Yehor Marichev <legal@rsqb.dev>
 # SPDX-License-Identifier: MPL-2.0
 #
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at https://mozilla.org/MPL/2.0/.
-# ────────────────────────────────────────────────────────────────────────
+#
 
 # TODO @rsqb: preconditions incomplete
 # TODO @rsqb: no environment legend
 # TODO @rsqb: no postconditions
 # TODO @rsqb: no usage example
-# ┌────────────────────────────────────────────────────────────────────────────┐
-# │  Preconditions:                                                            │
-# │    - realpath($0) == <project-root>/script/*                               │
-# └────────────────────────────────────────────────────────────────────────────┘
+# +----------------------------------------------------------------------------+
+# |  Preconditions:                                                            |
+# |    - realpath($0) == <project-root>/script/*                               |
+# +----------------------------------------------------------------------------+
 
-# ═════ Initialization ═════════════════════════════════════════════════════════
+# ==============================================================================
+# Initialization
+# ==============================================================================
 
-# ───── Prologue ───────────────────────────────────────────────────────────────
+# ------------------------------------------------------------------------------
+# Prologue
+# ------------------------------------------------------------------------------
 set -euf
 
 # Resolve script directory and <project-root>; cd to root
@@ -29,7 +33,9 @@ readonly SCRIPT_DIR="$PWD"
 cd ..
 readonly PROJECT_ROOT="$PWD"
 
-# ───── Constants ──────────────────────────────────────────────────────────────
+# ------------------------------------------------------------------------------
+# Constants
+# ------------------------------------------------------------------------------
 # NOTE: keep in sync with script/bootstrap and script/console
 readonly TOOLS_DIR="$PROJECT_ROOT/tools"
 readonly NIX_INSTALL_DIR="$TOOLS_DIR/nix"
@@ -39,7 +45,9 @@ readonly NP_HOME="$NP_LOCATION/.nix-portable"
 readonly DISK_IMAGE="$NIX_INSTALL_DIR/nix-portable-ext4.img"
 readonly MOUNT_POINT="$NP_HOME"
 
-# ═════ Functions ══════════════════════════════════════════════════════════════
+# ==============================================================================
+# Functions
+# ==============================================================================
 
 # XXX @rsqb: functions duplicated across scripts; worth a shared file?
 
@@ -62,7 +70,9 @@ msg() {
 	printf '\n' >&2
 }
 
-# ═════ Main ═══════════════════════════════════════════════════════════════════
+# ==============================================================================
+# Main
+# ==============================================================================
 
 # TODO @rsqb: no confirmation for destructive action
 # TODO @rsqb: no warning if nothing was removed

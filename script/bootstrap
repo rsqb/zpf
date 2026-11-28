@@ -1,26 +1,30 @@
 #!/usr/bin/env sh
 
-# ────────────────────────────────────────────────────────────────────────
-# SPDX-FileCopyrightText: Copyright © 2026 Yehor Marichev <legal@rsqb.dev>
+#
+# SPDX-FileCopyrightText: Copyright (c) 2026 Yehor Marichev <legal@rsqb.dev>
 # SPDX-License-Identifier: MPL-2.0
 #
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at https://mozilla.org/MPL/2.0/.
-# ────────────────────────────────────────────────────────────────────────
+#
 
 # TODO @rsqb: preconditions incomplete
 # TODO @rsqb: no environment legend
 # TODO @rsqb: no postconditions
 # TODO @rsqb: no usage example
-# ┌────────────────────────────────────────────────────────────────────────────┐
-# │  Preconditions:                                                            │
-# │    - realpath($0) == <project-root>/script/*                               │
-# └────────────────────────────────────────────────────────────────────────────┘
+# +----------------------------------------------------------------------------+
+# |  Preconditions:                                                            |
+# |    - realpath($0) == <project-root>/script/*                               |
+# +----------------------------------------------------------------------------+
 
-# ═════ Initialization ═════════════════════════════════════════════════════════
+# ==============================================================================
+# Initialization
+# ==============================================================================
 
-# ───── Prologue ───────────────────────────────────────────────────────────────
+# ------------------------------------------------------------------------------
+# Prologue
+# ------------------------------------------------------------------------------
 set -euf
 
 # Resolve script directory and <project-root>; cd to root
@@ -29,7 +33,9 @@ readonly SCRIPT_DIR="$PWD"
 cd ..
 readonly PROJECT_ROOT="$PWD"
 
-# ───── Constants ──────────────────────────────────────────────────────────────
+# ------------------------------------------------------------------------------
+# Constants
+# ------------------------------------------------------------------------------
 # NOTE: keep in sync with script/console and script/clean
 readonly TOOLS_DIR="$PROJECT_ROOT/tools"
 readonly NIX_INSTALL_DIR="$TOOLS_DIR/nix"
@@ -52,10 +58,14 @@ case $NP_RELEASE in
 esac
 readonly NP_URL="$NP_URL/$NP_ASSET"
 
-# ───── Environment ────────────────────────────────────────────────────────────
+# ------------------------------------------------------------------------------
+# Environment
+# ------------------------------------------------------------------------------
 readonly DISK_IMAGE_SIZE="${DISK_IMAGE_SIZE:-8G}"
 
-# ═════ Functions ══════════════════════════════════════════════════════════════
+# ==============================================================================
+# Functions
+# ==============================================================================
 
 # XXX @rsqb: functions duplicated across scripts; worth a shared file?
 
@@ -83,7 +93,9 @@ msg() {
 	printf '\n' >&2
 }
 
-# ═════ Main ═══════════════════════════════════════════════════════════════════
+# ==============================================================================
+# Main
+# ==============================================================================
 
 # Download nix-portable if missing
 # WARNING: nix-portable hangs on WSL if NP_HOME is still on Windows filesystem;
