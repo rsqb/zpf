@@ -17,6 +17,9 @@ Thumbs.db
 !.idea/icon.svg
 
 # Build
+# TODO @rsqb: drop once Nix shell sets the cache location
+.zig-cache/
+zig-out/
 /tools/
 
 # Local-only
