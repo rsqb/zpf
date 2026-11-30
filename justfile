@@ -17,7 +17,7 @@
 # └────────────────────────────────────────────────────────────────────────────┘
 
 # ───── Settings ───────────────────────────────────────────────────────────────
-set shell              := ["nu", '--no-config-file', '--commands']
+set shell              := ["sh", '-cu']
 set dotenv-load        := false
 set dotenv-override    := false
 set dotenv-required    := false
@@ -26,6 +26,10 @@ set no-exit-message    := true
 set lazy               := true
 set quiet              := true
 set script-interpreter := ["nu", '--no-config-file']
+
+# Guard against another justfile in CWD and another just on PATH inside script
+export JUST          := just_executable()
+export JUST_JUSTFILE := justfile()
 
 root := justfile_directory()
 
@@ -36,4 +40,4 @@ alias h := help
 [doc('Default: Show available recipes')]
 [default]
 help:
-	{{just_executable()}} --justfile {{justfile()}} --list --unsorted
+	"$JUST" --list --unsorted

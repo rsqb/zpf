@@ -24,7 +24,7 @@ in which view structure, data bindings, and invalidation are resolved at compile
 
 ## Requirements
 
-- **Zig:** [0.17](https://ziglang.org/download/#release-0.17.0)
+- **Zig:** [0.17.1](https://ziglang.org/download/#release-0.17.1)
 
 ## Development
 
