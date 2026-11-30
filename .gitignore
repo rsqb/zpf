@@ -7,17 +7,19 @@
 # file, You can obtain one at https://mozilla.org/MPL/2.0/.
 #
 
+# OS
+.DS_Store
+Thumbs.db
+
 # IDE
 .idea/*
 !.idea/externalDependencies.xml
 !.idea/icon.svg
 
-# OS
-.DS_Store
-Thumbs.db
+# Build
+/tools/
 
 # Local-only
-/tools/
-/scratch/*
 *.local.md
+/scratch/*
 !/scratch/.gitkeep
