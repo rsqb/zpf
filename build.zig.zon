@@ -8,7 +8,7 @@
 .{
     // Zero-overhead declarative UI framework for Zig.
     .name = .zpf,
-    .version = "0.1.0-dev.27+u56w49a",
+    .version = "0.1.0-dev.28+u56w49b",
     .fingerprint = 0x2dc9890f4f0ef616, // NOTE: Changing this has security and trust implications.
     .minimum_zig_version = "0.17.0",
     .paths = .{
