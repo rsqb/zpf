@@ -42,8 +42,20 @@ for prerequisites, dev workflow, project layout, and versioning.
 
 ## Licensing
 
-This project is licensed under the [Mozilla Public License 2.0](LICENSES/MPL-2.0.txt),
-unless a file states otherwise in its header or in [REUSE.toml](REUSE.toml).
+The licence of each file is stated in its header, in a .license file in the same directory,
+or in [REUSE.toml](REUSE.toml).
+
+In short, the ZPF package and the [graft](graft) tool are licensed under
+the [Mozilla Public License 2.0](LICENSES/MPL-2.0.txt).
+The templates and examples are licensed under
+the [MIT No Attribution](LICENSES/MIT-0.txt) licence.
+
+devkit, the project's configuration files, and the project's documentation
+are used to develop ZPF
+and are licensed under
+the [GNU Affero General Public License v3.0 only](LICENSES/AGPL-3.0-only.txt);
+they are not part of the ZPF package.
+
 Every licence used is in [LICENSES/](LICENSES/).
 
 No trademark rights are granted in the ZPF name, logo, or brand colour.
