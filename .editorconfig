@@ -57,6 +57,10 @@ max_line_length          = 80
 
 # ═════ Filetype defaults ══════════════════════════════════════════════════════
 
+[*.license]
+charset                  = latin1
+max_line_length          = 72
+
 [*.md]
 indent_style             = space
 indent_size              = 4

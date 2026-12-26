@@ -21,6 +21,7 @@
 
 *			text=auto eol=lf merge encoding=utf-8
 
+*.license		text eol=lf diff merge=text ascii
 .gitkeep		-text -eol diff -merge
 /KEYS			text eol=lf diff merge=text
 /PROJECT_COLOR		-text -eol diff -merge ascii
