@@ -27,10 +27,12 @@ Portable reproducible development workspace.
 
 <!-- FIXME @rsqb: dependencies of script/bootstrap not listed -->
 <!-- FIXME @rsqb: determine whether WSL (version 1) or WSL (version 2) must be used -->
-- **Unix:** _(none)_
-- **Windows:**
-  [WSL (Windows Subsystem for Linux)](https://learn.microsoft.com/en-us/windows/wsl/install)
-  with a distribution installed
+|                                                                        | Unix | Windows |
+|:-----------------------------------------------------------------------|:----:|:-------:|
+| `flake.nix` with default dev shell in project root                     | yes  |   yes   |
+| [WSL (Windows Subsystem for Linux)][WSL] with a distribution installed |  no  |   yes   |
+
+[WSL]: https://learn.microsoft.com/en-us/windows/wsl/install
 
 ## Workflow
 
@@ -47,7 +49,7 @@ Portable reproducible development workspace.
 
 ### Windows
 
-- Set up tools, show available recipes
+- Set up tools, show available recipes:
   ```powershell
   gc dev | iex
   ```
@@ -56,7 +58,7 @@ Portable reproducible development workspace.
   iex "&{$(gc dev)} shell"
   ```
 
-- Reset to pre-bootstrap state
+- Reset to pre-bootstrap state:
   ```powershell
   iex "&{$(gc dev)} clean"
   ```

@@ -65,8 +65,8 @@ The dispatcher consists of four minified segments concatenated in order, with no
 
    # No default case as `exec` hands over shell
    case ${1:-shell} in
-       shell) exec script/console ;;
-       clean) exec script/clean
+           shell) exec script/console ;;
+           clean) exec script/clean
    esac
 
    echo "usage: ./dev [shell|clean]" >&2

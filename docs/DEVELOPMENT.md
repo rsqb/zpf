@@ -45,13 +45,17 @@ See [devkit § Workflow](devkit/README.md#workflow).
 ├── examples/       # example projects
 ├── LICENSES/       # licence texts
 ├── scratch/        # temporary local files
-├── script/         # workflow scripts (bootstrap, console, clean)
+├── script/         # workflow scripts (bootstrap, console, clean, version)
+├── src/            # ZPF library source
 ├── templates/      # starter templates
 ├── .editorconfig   # formatting rules
+├── build.zig       # Zig build script
 ├── build.zig.zon   # Zig package manifest
 ├── dev             # polyglot script launcher
 ├── flake.nix       # Nix tool declarations
+├── graft           # file sync tool
 ├── justfile        # Just recipes
+├── MANIFEST        # list of devkit files distributed by graft
 ├── PROJECT_COLOR   # IDE project colour
 └── REUSE.toml      # licensing for headerless files
 ```
