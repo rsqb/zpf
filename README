@@ -1,0 +1,35 @@
+                   ZPF - Zig Presentation Foundation
+                   =================================
+
+    A retained-mode declarative UI framework for Zig, in which view
+    structure, data bindings, and invalidation are resolved at compile
+    time.
+
+    Pre-alpha; no working release yet.
+
+    This file is the overview distributed with the ZPF package.
+
+    The project is developed at https://github.com/rsqb/zpf.
+
+ I. REQUIREMENTS
+
+    o  Zig 0.17.1
+
+II. LICENSING
+
+    The ZPF package is licensed under the Mozilla Public License 2.0.
+    See LICENSE or LICENSES/MPL-2.0.txt.
+
+    No trademark rights are granted in the ZPF name.
+
+
+                              File licence
+------------------------------------------------------------------------
+
+Copyright (c) 2026 Yehor Marichev <legal@rsqb.dev>
+
+This Source Code Form is subject to the terms of the Mozilla Public
+License, v. 2.0. If a copy of the MPL was not distributed with this
+file, You can obtain one at https://mozilla.org/MPL/2.0/.
+
+SPDX-License-Identifier: MPL-2.0
