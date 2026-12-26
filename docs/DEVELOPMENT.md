@@ -20,40 +20,11 @@
 
 ## Prerequisites
 
-<!-- FIXME @rsqb: determine whether WSL (version 1) or WSL (version 2) must be used -->
-- **Unix:** _(none)_
-- **Windows:**
-  [WSL (Windows Subsystem for Linux)](https://learn.microsoft.com/en-us/windows/wsl/install)
-  with a distribution installed
+See [devkit § Prerequisites](devkit/README.md#prerequisites).
 
 ## Workflow
 
-> [!IMPORTANT]
-> Run from the project root, or substitute the path to [dev file](dev-launcher.md) (e.g. `../dev`).
->
-> **Windows:** only paths to ancestor directories work.
-
-### Unix
-
-- Set up tools, show available recipes: `./dev shell` or just `./dev`
-<!-- [force loose list in faulty renderers] -->
-- Reset to pre-bootstrap state: `./dev clean`
-
-### Windows
-
-- Set up tools, show available recipes
-  ```powershell
-  gc dev | iex
-  ```
-  or
-  ```powershell
-  iex "&{$(gc dev)} shell"
-  ```
-
-- Reset to pre-bootstrap state
-  ```powershell
-  iex "&{$(gc dev)} clean"
-  ```
+See [devkit § Workflow](devkit/README.md#workflow).
 
 ## Editors
 

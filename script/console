@@ -169,6 +169,7 @@ if [ -s "$NP_BIN" ] && [ -x "$NP_BIN" ]; then
 	# TODO @rsqb: print only if bootstrap acted; silent otherwise
 	msg 'entering dev environment...'
 
+	# TODO @rsqb: list justfile recipes as default startup command
 	# Run "$@" in dev environment, or interactive shell if none
 	export XDG_CACHE_HOME
 	exec "$NP_BIN" nix develop --no-warn-dirty --ignore-environment \

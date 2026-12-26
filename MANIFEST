@@ -28,6 +28,8 @@ sync LICENSES/AGPL-3.0-only.txt
 sync LICENSES/MPL-2.0.txt
 sync dev
 sync dev.license
+sync docs/devkit/README.md
+sync docs/devkit/dev-launcher.md
 sync docs/devkit/man/man1/bootstrap.1
 sync docs/devkit/man/man1/clean.1
 sync docs/devkit/man/man1/console.1
