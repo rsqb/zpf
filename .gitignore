@@ -29,6 +29,7 @@ Thumbs.db
 # TODO @rsqb: drop once Nix shell sets the cache location
 .zig-cache/
 zig-out/
+/dist/
 /tools/
 
 # Local-only

@@ -66,6 +66,7 @@
 *.nix			text eol=lf diff merge=text
 *.toml			text eol=lf diff=ini merge=text
 *.xml			text eol=lf diff=html merge=text
+*.yml			text eol=lf diff merge=text
 *.zon			text eol=lf diff merge=text
 /.editorconfig		text eol=lf diff=ini merge=text
 /.gitattributes		text eol=lf diff merge=text ascii
