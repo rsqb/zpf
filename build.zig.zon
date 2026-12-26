@@ -1,14 +1,15 @@
-// SPDX-FileCopyrightText: Copyright (c) 2026 Yehor Marichev <legal@rsqb.dev>
-// SPDX-License-Identifier: MPL-2.0
+// Copyright (c) 2026 Yehor Marichev <legal@rsqb.dev>
 //
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this
 // file, You can obtain one at https://mozilla.org/MPL/2.0/.
+//
+// SPDX-License-Identifier: MPL-2.0
 
 .{
     // Zero-overhead declarative UI framework for Zig.
     .name = .zpf,
-    .version = "0.1.0-dev.33+u56w49g",
+    .version = "0.1.0-dev.34+u56w52a",
     .fingerprint = 0x2dc9890f4f0ef616, // NOTE: Changing this has security and trust implications.
     .minimum_zig_version = "0.17.1",
     .paths = .{
