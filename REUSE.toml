@@ -28,8 +28,3 @@ SPDX-License-Identifier = "MIT-0"
 path = ["VERSION", "flake.lock"]
 SPDX-FileCopyrightText = "NONE"
 SPDX-License-Identifier = "CC0-1.0"
-
-[[annotations]]
-path = ["PROJECT_COLOR"]
-SPDX-FileCopyrightText = "Copyright (c) 2026 Yehor Marichev <legal@rsqb.dev>"
-SPDX-License-Identifier = "CC-BY-ND-4.0"
