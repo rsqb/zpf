@@ -58,4 +58,4 @@ they are not part of the ZPF package.
 
 Every licence used is in [LICENSES/](LICENSES/).
 
-No trademark rights are granted in the ZPF name, logo, or brand colour.
+No trademark rights are granted in the ZPF name, logo, or brand colours.
