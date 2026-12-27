@@ -26,18 +26,12 @@
 		<plugin id="com.intellij.modules.json"/>
 		<!-- YAML language support; used by Mermaid -->
 		<plugin id="org.jetbrains.plugins.yaml"/>
-		<!-- TOML configuration language support -->
-		<plugin id="org.toml.lang"/>
 		<!-- Embedded browser; used by Markdown (images) -->
 		<plugin id="com.intellij.modules.jcef"/>
 
 		<!-- ───── VCS ───────────────────────────────────────────────────────────────────────── -->
 		<!-- Git integration -->
 		<plugin id="Git4Idea"/>
-		<!-- .gitattributes syntax highlighting & completion -->
-		<plugin id="com.github.xepozz.gitattributes"/>
-		<!-- .gitignore/.dockerignore file support -->
-		<plugin id="mobi.hsz.idea.gitignore"/>
 
 		<!-- ───── Docs ──────────────────────────────────────────────────────────────────────── -->
 		<!-- Markdown editor & preview; used by Mermaid -->
@@ -56,8 +50,6 @@
 		<plugin id="com.jetbrains.sh"/>
 		<!-- Nix language support -->
 		<plugin id="nix-idea"/>
-		<!-- Just command runner justfile support -->
-		<plugin id="org.mvnsearch.plugins.justPlugin"/>
 		<!-- NuShell syntax highlighting -->
 		<plugin id="co.anbora.labs.nushell.community"/>
 
