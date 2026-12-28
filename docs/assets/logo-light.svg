@@ -59,18 +59,18 @@
 		         points="282.76,46.22 352.77,59.28 449.47,161.91 476.16,251.48 449.42,361.48 352.68,458.41
 		                 229.24,465.78 159.23,452.72 62.53,350.09 35.84,260.52 62.58,150.52 159.32,53.59"/>
 		<mask id="zpf-logo-silhouette-mask">
-			<use href="#zpf-logo-outline" fill="#fff"/>
+			<use href="#zpf-logo-outline" fill="#ffffff"/>
 		</mask>
 		<!-- Lambertian direct-light map: white = fully lit, black = unlit -->
 		<g id="zpf-logo-direct-light-map" color-interpolation="sRGB">
 			<!-- Fully lit baseline -->
-			<use href="#zpf-logo-outline" fill="#fff" stroke="none"/>
+			<use href="#zpf-logo-outline" fill="#ffffff" stroke="none"/>
 			<!-- Relative geometric darkness of each facet under no ambient light -->
 			<!-- FIXME @rsqb: fill gaps and fix jagged edges, use crispEdges -->
 			<!-- TODO @rsqb: penumbra gradient shadow could be added (defined light source) -->
 			<!-- TODO @rsqb: specular reflection could be added -->
 			<!-- TODO @rsqb: material texturing could be added (e.g. velvet) -->
-			<g fill="#000"
+			<g fill="#000000"
 			   stroke="none"
 			   shape-rendering="geometricPrecision">
 				<!-- TODO @rsqb: a better light direction could be chosen -->
@@ -108,7 +108,7 @@
 	<g id="zpf-logo-layers"
 	   color-interpolation="linearRGB"
 	   mask="url(#zpf-logo-silhouette-mask)">
-		<use href="#zpf-logo-outline" fill="#000"/>
+		<use href="#zpf-logo-outline" fill="#000000"/>
 		<use href="#zpf-logo-outline"
 		     fill="currentColor"
 		     mask="url(#zpf-logo-illumination-mask)"/>

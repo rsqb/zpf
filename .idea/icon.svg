@@ -55,18 +55,18 @@
 		         points="289.60,50.66 377.56,67.07 442.63,136.14 476.16,248.66 442.57,386.85 377.47,452.08
 		                 222.40,461.34 134.44,444.93 69.37,375.86 35.84,263.34 69.43,125.15 134.53,59.92"/>
 		<mask id="figure-silhouette-mask">
-			<use href="#figure-outline" fill="#fff"/>
+			<use href="#figure-outline" fill="#ffffff"/>
 		</mask>
 		<!-- Lambertian direct-light map: white = fully lit, black = unlit -->
 		<g id="figure-direct-light-map" color-interpolation="sRGB">
 			<!-- Fully lit baseline -->
-			<use href="#figure-outline" fill="#fff" stroke="none"/>
+			<use href="#figure-outline" fill="#ffffff" stroke="none"/>
 			<!-- FIXME @rsqb: fill gaps and fix jagged edges, use crispEdges -->
 			<!-- TODO @rsqb: penumbra gradient shadow could be added (defined light source) -->
 			<!-- TODO @rsqb: specular reflection could be added -->
 			<!-- TODO @rsqb: material texturing could be added (e.g. velvet) -->
 			<!-- Relative geometric darkness of each facet under no ambient light -->
-			<g fill="#000"
+			<g fill="#000000"
 			   stroke="none"
 			   shape-rendering="geometricPrecision">
 				<!-- TODO @rsqb: a better light direction could be chosen -->
@@ -104,7 +104,7 @@
 	<g id="figure-layers"
 	   color-interpolation="linearRGB"
 	   mask="url(#figure-silhouette-mask)">
-		<use href="#figure-outline" fill="#000"/>
+		<use href="#figure-outline" fill="#000000"/>
 		<use href="#figure-outline"
 		     fill="currentColor"
 		     mask="url(#figure-illumination-mask)"/>
